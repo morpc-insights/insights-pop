@@ -1,0 +1,92 @@
+name: insights-pop-data
+title: MORPC Insights | Population | Data Package
+description: 'This dataset provides the best available historical and forecasted population
+  estimates for the Central Ohio region and the counties and communities therein.  Estimates
+  are compiled from a variety of sources including the following: Census decennial
+  counts (CENDEC), Census Intercensal Estimates (CENINT), Census Population Estimates
+  Program (CENPEP), Mid-Ohio Regional Planning Commission (MORPC).  Note that different
+  sources provide estimates as of different days throughout the year, so be sure to
+  note the entire date in the "Date" field.  Also note that different vintages and/or
+  scenarios may be provided for different geographies. The vintage and scenario are
+  indicated in the VariableName field, as applicable.  Vintage refers to the time
+  that the value was produced or released.  Earlier and  (perhaps) later vintages
+  may be available from the original sources.'
+contributors:
+  - title: MORPC Data Team
+    organization: Mid-Ohio Regional Planning Commission
+    email: dataandmaps@morpc.org
+version: 2026.09.29
+resources:
+  - name: output
+    type: table
+    title: MORPC Insights | Population | Data table
+    description: 'This dataset provides the best available historical and forecasted
+      population estimates for the Central Ohio region and the counties and communities
+      therein.  Estimates are compiled from a variety of sources including the following:
+      Census decennial counts (CENDEC), Census Intercensal Estimates (CENINT), Census
+      Population Estimates Program (CENPEP), Mid-Ohio Regional Planning Commission
+      (MORPC).  Note that different sources provide estimates as of different days
+      throughout the year, so be sure to note the entire date in the "Date" field.  Also
+      note that different vintages and/or scenarios may be provided for different
+      geographies. The vintage and scenario are indicated in the VariableName field,
+      as applicable.  Vintage refers to the time that the value was produced or released.  Earlier
+      and  (perhaps) later vintages may be available from the original sources.'
+    profile: data-resource
+    path: output_data/morpc-insights-pop-temporal.csv
+    scheme: file
+    format: csv
+    mediatype: text/csv
+    hash: 4d703d1e8bbc1da53c6415b0fba40834
+    bytes: 329812
+    schema: output_data/morpc-insights-pop-temporal.schema.yaml
+  - name: input_combinedpop
+    type: table
+    title: MORPC Collected Population Data
+    description: 'This dataset is a compendium of population counts, estimates, and
+      projections for geographies in the MORPC 15-County region that has been compiled
+      from various sources and converted to a standard form.  The input sources include:
+      Census Decennial Census, Census Intercensal Estimates, Census Population Estimates
+      Program, Census American Community Survey, Mid-Ohio Regional Planning Commission,
+      Ohio Department of Development, ESRI.'
+    profile: data-resource
+    path: input_data/morpc-pop-collect.csv
+    scheme: file
+    format: csv
+    mediatype: text/csv
+    hash: b7a2d6c884719f19f9241c33c6fbe93d
+    bytes: 3978636
+    schema: input_data/morpc-pop-collect.schema.yaml
+  - name: input_geoslookup
+    type: table
+    title: Identifiers for geographies of interest to MORPC
+    description: 'This table provides the identifiers and metadata for a set of geographies
+      for the MORPC 15-county region derived from several sources. The geographies
+      themselves are available in an associated geopackage. For more information,
+      see the morpc-geos-collect workflow.  Identifiers are included for the following
+      geographies: REGIONTDM-MORPC, COUNTY-MORPC, REGION10, REGIONONECBUS, REGION7,
+      UNSD, PLACE, JURIS-MORPC, JURIS-COUNTY-MORPC, COUNTY-COUSUB, JURIS, CBSA, JURIS-COUNTY,
+      REGIONCORPO, LIBRARYD, PLACE-COUNTY, REGION15, COUNTY-TOWNSHIP-REMAINDER, REGIONCEDS,
+      URBANAREA, REGIONSWACO, REGIONMPO-MORPC, COUNTY'
+    profile: data-resource
+    path: https://github.com/morpc/morpc-geos-collect/releases/download/v2026.9.11/morpc-geos-lookup.csv
+    scheme: https
+    format: csv
+    mediatype: text/csv
+    hash: 17433776b3c0e630736f2b21638d3ff4
+    bytes: 260193
+    schema: input_data/morpc-geos-lookup.schema.yaml
+    _cache: input_data/morpc-geos-lookup.csv
+  - name: process
+    type: file
+    title: MORPC Insights | Population | Process
+    description: This is the Python script used to assemble the data included in this
+      tileset.  The script is implemented as a Juypter notebook.  The script also
+      produces the thumbnail images and assembles the Insights Data Package, Presentation
+      Package, and Tileset Package contents.
+    path: morpc-insights-pop-temporal.ipynb
+    scheme: file
+    format: ipynb
+    mediatype: text/plain
+_vintage: '2026'
+_updateInterval: annually
+_techDetailsUrl: https://github.com/morpc-insights/insights-pop

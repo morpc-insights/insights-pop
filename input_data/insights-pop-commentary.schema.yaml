@@ -1,0 +1,36 @@
+fields:
+  - name: GeoType
+    type: string
+    description: A label that describes the geographic scale of the data shown on the tile and allows for filtering of the tiles by geographic scale
+    format: default
+    constraints:
+        enum:
+            - Region
+            - County
+            - Community
+  - name: GeoName
+    type: string
+    description: A label that describes the specific geographic area that the data on the tile represents and allows for filtering of the tiles by specific geography.  Name is unique for a given geography  type but is not unique globally.
+    format: default
+  - name: Headline
+    type: string
+    description: A headline which provides a key insight about the data shown on the tile
+    format: default
+  - name: Commentary
+    type: string
+    description: Further elaboration on the insight described in the headline
+    format: default
+  - name: ThumbnailURL
+    type: string
+    description: Link to the thumbnail image that is shown on the tile
+    format: uri
+  - name: DataProductURL
+    type: string
+    description: Link to the data product from which the tile content was extracted
+    format: uri
+missingValues:
+  - ''
+primaryKey:
+  - GeoType
+  - GeoName
+  
