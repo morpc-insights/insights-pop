@@ -7636,6 +7636,7 @@ a.anchor-link {
 <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">matplotlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">pyplot</span> <span class="k">as</span> <span class="n">plt</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">posixpath</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">re</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">frictionless</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">ipykernel</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">pathlib</span>
@@ -7659,7 +7660,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:49,510 | INFO | morpc.logs.config_logs: Set up logging save to file "insight-pop.log", log level "info"
+<pre>2026-09-30 09:41:34,492 | INFO | morpc.logs.config_logs: Set up logging save to file "insight-pop.log", log level "info"
 </pre>
 </div>
 </div>
@@ -7838,7 +7839,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:49,568 | INFO | __main__.&lt;module&gt;: Using Census PEP post-censal estimates for the years 2020 to 2025
+<pre>2026-09-30 09:41:34,537 | INFO | __main__.&lt;module&gt;: Using Census PEP post-censal estimates for the years 2020 to 2025
 </pre>
 </div>
 </div>
@@ -8059,7 +8060,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:49,647 | INFO | __main__.&lt;module&gt;: Resource file: ..\morpc-pop-collect\output_data\morpc-pop-collect.resource.yaml
+<pre>2026-09-30 09:41:34,604 | INFO | __main__.&lt;module&gt;: Resource file: ..\morpc-pop-collect\output_data\morpc-pop-collect.resource.yaml
 </pre>
 </div>
 </div>
@@ -8098,7 +8099,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:49,659 | INFO | __main__.&lt;module&gt;: Resource file: ..\morpc-geos-collect\output_data\morpc-geos-lookup.resource.yaml
+<pre>2026-09-30 09:41:34,613 | INFO | __main__.&lt;module&gt;: Resource file: ..\morpc-geos-collect\output_data\morpc-geos-lookup.resource.yaml
 </pre>
 </div>
 </div>
@@ -8139,8 +8140,8 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:49,675 | INFO | __main__.&lt;module&gt;: Data: input_data\insights-pop-commentary.xlsx
-2026-09-29 23:16:49,677 | INFO | __main__.&lt;module&gt;: Schema: input_data\insights-pop-commentary.schema.yaml
+<pre>2026-09-30 09:41:34,617 | INFO | __main__.&lt;module&gt;: Data: input_data\insights-pop-commentary.xlsx
+2026-09-30 09:41:34,617 | INFO | __main__.&lt;module&gt;: Schema: input_data\insights-pop-commentary.schema.yaml
 </pre>
 </div>
 </div>
@@ -8249,9 +8250,9 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:49,714 | INFO | __main__.&lt;module&gt;: Data: output_data\morpc-insights-pop-temporal.csv
-2026-09-29 23:16:49,716 | INFO | __main__.&lt;module&gt;: Schema: output_data\morpc-insights-pop-temporal.schema.yaml
-2026-09-29 23:16:49,718 | INFO | __main__.&lt;module&gt;: Resource file: output_data\morpc-insights-pop-temporal.resource.yaml
+<pre>2026-09-30 09:41:34,650 | INFO | __main__.&lt;module&gt;: Data: output_data\morpc-insights-pop-temporal.csv
+2026-09-30 09:41:34,651 | INFO | __main__.&lt;module&gt;: Schema: output_data\morpc-insights-pop-temporal.schema.yaml
+2026-09-30 09:41:34,651 | INFO | __main__.&lt;module&gt;: Resource file: output_data\morpc-insights-pop-temporal.resource.yaml
 </pre>
 </div>
 </div>
@@ -8309,18 +8310,18 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:49,729 | INFO | __main__.&lt;module&gt;: Loading archived data found at input_data\morpc-pop-collect.resource.yaml.
-2026-09-29 23:16:49,731 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location input_data\morpc-pop-collect.resource.yaml
-2026-09-29 23:16:50,031 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
-2026-09-29 23:16:50,031 | INFO | morpc.frictionless.frictionless.load_data: Loading data, resource file, and schema (if applicable) from their source locations
-2026-09-29 23:16:50,031 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-pop-collect.csv
-2026-09-29 23:16:50,031 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-pop-collect.resource.yaml
-2026-09-29 23:16:50,031 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-pop-collect.schema.yaml
-2026-09-29 23:16:50,031 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
-2026-09-29 23:16:50,044 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
-2026-09-29 23:16:51,958 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
-2026-09-29 23:16:51,958 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
-2026-09-29 23:16:52,042 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
+<pre>2026-09-30 09:41:34,660 | INFO | __main__.&lt;module&gt;: Loading archived data found at input_data\morpc-pop-collect.resource.yaml.
+2026-09-30 09:41:34,661 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location input_data\morpc-pop-collect.resource.yaml
+2026-09-30 09:41:35,155 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
+2026-09-30 09:41:35,155 | INFO | morpc.frictionless.frictionless.load_data: Loading data, resource file, and schema (if applicable) from their source locations
+2026-09-30 09:41:35,155 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-pop-collect.csv
+2026-09-30 09:41:35,159 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-pop-collect.resource.yaml
+2026-09-30 09:41:35,159 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-pop-collect.schema.yaml
+2026-09-30 09:41:35,159 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
+2026-09-30 09:41:35,159 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
+2026-09-30 09:41:37,101 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
+2026-09-30 09:41:37,101 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
+2026-09-30 09:41:37,186 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
 </pre>
 </div>
 </div>
@@ -8488,18 +8489,18 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:52,932 | INFO | morpc_census.geos.census_geoid_to_morpc: Attempting to load MORPC geography lookup table from path: ..\morpc-geos-collect\output_data\morpc-geos-lookup.resource.yaml
-2026-09-29 23:16:52,932 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location ..\morpc-geos-collect\output_data\morpc-geos-lookup.resource.yaml
-2026-09-29 23:16:52,963 | INFO | morpc.frictionless.frictionless.resolve_data_path: Using local cached copy of the data at ..\morpc-geos-collect\output_data\morpc-geos-lookup.csv
-2026-09-29 23:16:52,963 | INFO | morpc.frictionless.frictionless._verify_hash: Verified ..\morpc-geos-collect\output_data\morpc-geos-lookup.csv against the md5 hash recorded in the resource.
-2026-09-29 23:16:52,963 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
-2026-09-29 23:16:52,963 | INFO | morpc.frictionless.frictionless.load_data: Loading data, resource file, and schema (if applicable) from their source locations
-2026-09-29 23:16:52,963 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: ..\morpc-geos-collect\output_data\morpc-geos-lookup.csv
-2026-09-29 23:16:52,963 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: ..\morpc-geos-collect\output_data\morpc-geos-lookup.resource.yaml
-2026-09-29 23:16:52,963 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: ..\morpc-geos-collect\output_data\morpc-geos-lookup.schema.yaml
-2026-09-29 23:16:52,977 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
-2026-09-29 23:16:53,005 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
-2026-09-29 23:16:53,034 | WARNING | morpc_census.geos.census_geoid_to_morpc: The following GEOIDs were not found in the MORPC geography lookup table and may be invalid: M100000US3902022,M100000US3902266,M100000US3905013,M100000US3906670,M100000US3906740,M100000US3907888,M100000US3909596,M100000US3911334,M100000US3912056,M100000US3914280,M100000US3914288,M100000US3920198,M100000US3921784,M100000US3923702,M100000US3925676,M100000US3926110,M100000US3930828,M100000US3931434,M100000US3932928,M100000US3933362,M100000US3934594,M100000US3935126,M100000US3936512,M100000US3936624,M100000US3937142,M100000US3938276,M100000US3939088,M100000US3940124,M100000US3941146,M100000US3941363,M100000US3942966,M100000US3943792,M100000US3944636,M100000US3947950,M100000US3948230,M100000US3954320,M100000US3958800,M100000US3959724,M100000US3963758,M100000US3965298,M100000US3965676,M100000US3966880,M100000US3967804,M100000US3968448,M100000US3973530,M100000US3976666,M100000US3983776
+<pre>2026-09-30 09:41:38,089 | INFO | morpc_census.geos.census_geoid_to_morpc: Attempting to load MORPC geography lookup table from path: ..\morpc-geos-collect\output_data\morpc-geos-lookup.resource.yaml
+2026-09-30 09:41:38,089 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location ..\morpc-geos-collect\output_data\morpc-geos-lookup.resource.yaml
+2026-09-30 09:41:38,127 | INFO | morpc.frictionless.frictionless.resolve_data_path: Using local cached copy of the data at ..\morpc-geos-collect\output_data\morpc-geos-lookup.csv
+2026-09-30 09:41:38,136 | INFO | morpc.frictionless.frictionless._verify_hash: Verified ..\morpc-geos-collect\output_data\morpc-geos-lookup.csv against the md5 hash recorded in the resource.
+2026-09-30 09:41:38,138 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
+2026-09-30 09:41:38,142 | INFO | morpc.frictionless.frictionless.load_data: Loading data, resource file, and schema (if applicable) from their source locations
+2026-09-30 09:41:38,143 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: ..\morpc-geos-collect\output_data\morpc-geos-lookup.csv
+2026-09-30 09:41:38,145 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: ..\morpc-geos-collect\output_data\morpc-geos-lookup.resource.yaml
+2026-09-30 09:41:38,145 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: ..\morpc-geos-collect\output_data\morpc-geos-lookup.schema.yaml
+2026-09-30 09:41:38,145 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
+2026-09-30 09:41:38,163 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
+2026-09-30 09:41:38,193 | WARNING | morpc_census.geos.census_geoid_to_morpc: The following GEOIDs were not found in the MORPC geography lookup table and may be invalid: M100000US3902022,M100000US3902266,M100000US3905013,M100000US3906670,M100000US3906740,M100000US3907888,M100000US3909596,M100000US3911334,M100000US3912056,M100000US3914280,M100000US3914288,M100000US3920198,M100000US3921784,M100000US3923702,M100000US3925676,M100000US3926110,M100000US3930828,M100000US3931434,M100000US3932928,M100000US3933362,M100000US3934594,M100000US3935126,M100000US3936512,M100000US3936624,M100000US3937142,M100000US3938276,M100000US3939088,M100000US3940124,M100000US3941146,M100000US3941363,M100000US3942966,M100000US3943792,M100000US3944636,M100000US3947950,M100000US3948230,M100000US3954320,M100000US3958800,M100000US3959724,M100000US3963758,M100000US3965298,M100000US3965676,M100000US3966880,M100000US3967804,M100000US3968448,M100000US3973530,M100000US3976666,M100000US3983776
 </pre>
 </div>
 </div>
@@ -8542,7 +8543,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:53,078 | INFO | __main__.&lt;module&gt;: A MORPC GEOID has been assigned for all records.
+<pre>2026-09-30 09:41:38,232 | INFO | __main__.&lt;module&gt;: A MORPC GEOID has been assigned for all records.
 </pre>
 </div>
 </div>
@@ -8904,20 +8905,20 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:53,177 | INFO | __main__.&lt;module&gt;: Loading archived data found at input_data\morpc-geos-lookup.resource.yaml.
-2026-09-29 23:16:53,177 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location input_data\morpc-geos-lookup.resource.yaml
-2026-09-29 23:16:53,203 | INFO | morpc.frictionless.frictionless.resolve_data_path: Using local cached copy of the data at input_data\morpc-geos-lookup.csv
-2026-09-29 23:16:53,203 | INFO | morpc.frictionless.frictionless._verify_hash: Verified input_data\morpc-geos-lookup.csv against the md5 hash recorded in the resource.
-2026-09-29 23:16:53,209 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
-2026-09-29 23:16:53,209 | INFO | morpc.frictionless.frictionless.load_data: Loading data, resource file, and schema (if applicable) from their source locations
-2026-09-29 23:16:53,209 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-geos-lookup.csv
-2026-09-29 23:16:53,209 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-geos-lookup.resource.yaml
-2026-09-29 23:16:53,209 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-geos-lookup.schema.yaml
-2026-09-29 23:16:53,209 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
-2026-09-29 23:16:53,209 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
-2026-09-29 23:16:55,453 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
-2026-09-29 23:16:55,453 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
-2026-09-29 23:16:55,453 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
+<pre>2026-09-30 09:41:38,382 | INFO | __main__.&lt;module&gt;: Loading archived data found at input_data\morpc-geos-lookup.resource.yaml.
+2026-09-30 09:41:38,384 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location input_data\morpc-geos-lookup.resource.yaml
+2026-09-30 09:41:38,417 | INFO | morpc.frictionless.frictionless.resolve_data_path: Using local cached copy of the data at input_data\morpc-geos-lookup.csv
+2026-09-30 09:41:38,426 | INFO | morpc.frictionless.frictionless._verify_hash: Verified input_data\morpc-geos-lookup.csv against the md5 hash recorded in the resource.
+2026-09-30 09:41:38,428 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
+2026-09-30 09:41:38,429 | INFO | morpc.frictionless.frictionless.load_data: Loading data, resource file, and schema (if applicable) from their source locations
+2026-09-30 09:41:38,429 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-geos-lookup.csv
+2026-09-30 09:41:38,438 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-geos-lookup.resource.yaml
+2026-09-30 09:41:38,438 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-geos-lookup.schema.yaml
+2026-09-30 09:41:38,442 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
+2026-09-30 09:41:38,446 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
+2026-09-30 09:41:40,792 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
+2026-09-30 09:41:40,792 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
+2026-09-30 09:41:40,808 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
 </pre>
 </div>
 </div>
@@ -9211,7 +9212,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:56,150 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
+<pre>2026-09-30 09:41:41,752 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
 </pre>
 </div>
 </div>
@@ -9476,7 +9477,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:56,242 | INFO | __main__.&lt;module&gt;: Including decennial counts for years: 2000, 2010, 2020
+<pre>2026-09-30 09:41:41,813 | INFO | __main__.&lt;module&gt;: Including decennial counts for years: 2000, 2010, 2020
 </pre>
 </div>
 </div>
@@ -9574,7 +9575,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:56,302 | INFO | __main__.&lt;module&gt;: Decennial data is available for all years in specified range.
+<pre>2026-09-30 09:41:41,880 | INFO | __main__.&lt;module&gt;: Decennial data is available for all years in specified range.
 </pre>
 </div>
 </div>
@@ -9639,9 +9640,9 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:56,376 | INFO | __main__.&lt;module&gt;: 2000: 2000
-2026-09-29 23:16:56,381 | INFO | __main__.&lt;module&gt;: 2010: 2010
-2026-09-29 23:16:56,384 | INFO | __main__.&lt;module&gt;: 2020: 2020
+<pre>2026-09-30 09:41:41,914 | INFO | __main__.&lt;module&gt;: 2000: 2000
+2026-09-30 09:41:41,931 | INFO | __main__.&lt;module&gt;: 2010: 2010
+2026-09-30 09:41:41,937 | INFO | __main__.&lt;module&gt;: 2020: 2020
 </pre>
 </div>
 </div>
@@ -9694,7 +9695,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:56,399 | INFO | __main__.&lt;module&gt;: Detected reference period frequency Y-APR
+<pre>2026-09-30 09:41:41,953 | INFO | __main__.&lt;module&gt;: Detected reference period frequency Y-APR
 </pre>
 </div>
 </div>
@@ -9950,7 +9951,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:56,535 | INFO | __main__.&lt;module&gt;: Including intercensal estimates for years: 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019
+<pre>2026-09-30 09:41:42,053 | INFO | __main__.&lt;module&gt;: Including intercensal estimates for years: 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019
 </pre>
 </div>
 </div>
@@ -10048,7 +10049,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:56,583 | INFO | __main__.&lt;module&gt;: Intercensal data is available for all years in specified range.
+<pre>2026-09-30 09:41:42,105 | INFO | __main__.&lt;module&gt;: Intercensal data is available for all years in specified range.
 </pre>
 </div>
 </div>
@@ -10113,26 +10114,26 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:56,648 | INFO | __main__.&lt;module&gt;: 2000: 2012
-2026-09-29 23:16:56,648 | INFO | __main__.&lt;module&gt;: 2001: 2012
-2026-09-29 23:16:56,648 | INFO | __main__.&lt;module&gt;: 2002: 2012
-2026-09-29 23:16:56,648 | INFO | __main__.&lt;module&gt;: 2003: 2012
-2026-09-29 23:16:56,648 | INFO | __main__.&lt;module&gt;: 2004: 2012
-2026-09-29 23:16:56,648 | INFO | __main__.&lt;module&gt;: 2005: 2012
-2026-09-29 23:16:56,648 | INFO | __main__.&lt;module&gt;: 2006: 2012
-2026-09-29 23:16:56,648 | INFO | __main__.&lt;module&gt;: 2007: 2012
-2026-09-29 23:16:56,648 | INFO | __main__.&lt;module&gt;: 2008: 2012
-2026-09-29 23:16:56,664 | INFO | __main__.&lt;module&gt;: 2009: 2012
-2026-09-29 23:16:56,664 | INFO | __main__.&lt;module&gt;: 2010: 2024
-2026-09-29 23:16:56,664 | INFO | __main__.&lt;module&gt;: 2011: 2024
-2026-09-29 23:16:56,670 | INFO | __main__.&lt;module&gt;: 2012: 2024
-2026-09-29 23:16:56,670 | INFO | __main__.&lt;module&gt;: 2013: 2024
-2026-09-29 23:16:56,670 | INFO | __main__.&lt;module&gt;: 2014: 2024
-2026-09-29 23:16:56,670 | INFO | __main__.&lt;module&gt;: 2015: 2024
-2026-09-29 23:16:56,670 | INFO | __main__.&lt;module&gt;: 2016: 2024
-2026-09-29 23:16:56,680 | INFO | __main__.&lt;module&gt;: 2017: 2024
-2026-09-29 23:16:56,680 | INFO | __main__.&lt;module&gt;: 2018: 2024
-2026-09-29 23:16:56,680 | INFO | __main__.&lt;module&gt;: 2019: 2024
+<pre>2026-09-30 09:41:42,194 | INFO | __main__.&lt;module&gt;: 2000: 2012
+2026-09-30 09:41:42,197 | INFO | __main__.&lt;module&gt;: 2001: 2012
+2026-09-30 09:41:42,199 | INFO | __main__.&lt;module&gt;: 2002: 2012
+2026-09-30 09:41:42,202 | INFO | __main__.&lt;module&gt;: 2003: 2012
+2026-09-30 09:41:42,205 | INFO | __main__.&lt;module&gt;: 2004: 2012
+2026-09-30 09:41:42,205 | INFO | __main__.&lt;module&gt;: 2005: 2012
+2026-09-30 09:41:42,214 | INFO | __main__.&lt;module&gt;: 2006: 2012
+2026-09-30 09:41:42,219 | INFO | __main__.&lt;module&gt;: 2007: 2012
+2026-09-30 09:41:42,224 | INFO | __main__.&lt;module&gt;: 2008: 2012
+2026-09-30 09:41:42,229 | INFO | __main__.&lt;module&gt;: 2009: 2012
+2026-09-30 09:41:42,234 | INFO | __main__.&lt;module&gt;: 2010: 2024
+2026-09-30 09:41:42,239 | INFO | __main__.&lt;module&gt;: 2011: 2024
+2026-09-30 09:41:42,243 | INFO | __main__.&lt;module&gt;: 2012: 2024
+2026-09-30 09:41:42,246 | INFO | __main__.&lt;module&gt;: 2013: 2024
+2026-09-30 09:41:42,246 | INFO | __main__.&lt;module&gt;: 2014: 2024
+2026-09-30 09:41:42,251 | INFO | __main__.&lt;module&gt;: 2015: 2024
+2026-09-30 09:41:42,251 | INFO | __main__.&lt;module&gt;: 2016: 2024
+2026-09-30 09:41:42,264 | INFO | __main__.&lt;module&gt;: 2017: 2024
+2026-09-30 09:41:42,269 | INFO | __main__.&lt;module&gt;: 2018: 2024
+2026-09-30 09:41:42,276 | INFO | __main__.&lt;module&gt;: 2019: 2024
 </pre>
 </div>
 </div>
@@ -10185,7 +10186,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:56,690 | INFO | __main__.&lt;module&gt;: Detected reference period frequency Y-JUN
+<pre>2026-09-30 09:41:42,299 | INFO | __main__.&lt;module&gt;: Detected reference period frequency Y-JUN
 </pre>
 </div>
 </div>
@@ -10441,7 +10442,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:56,821 | INFO | __main__.&lt;module&gt;: Including PEP estimates for years: 2020, 2021, 2022, 2023, 2024, 2025
+<pre>2026-09-30 09:41:42,406 | INFO | __main__.&lt;module&gt;: Including PEP estimates for years: 2020, 2021, 2022, 2023, 2024, 2025
 </pre>
 </div>
 </div>
@@ -10539,7 +10540,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:56,883 | INFO | __main__.&lt;module&gt;: PEP data is available for all years in specified range.
+<pre>2026-09-30 09:41:42,456 | INFO | __main__.&lt;module&gt;: PEP data is available for all years in specified range.
 </pre>
 </div>
 </div>
@@ -10604,12 +10605,12 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:56,942 | INFO | __main__.&lt;module&gt;: 2020: 2025
-2026-09-29 23:16:56,942 | INFO | __main__.&lt;module&gt;: 2021: 2025
-2026-09-29 23:16:56,942 | INFO | __main__.&lt;module&gt;: 2022: 2025
-2026-09-29 23:16:56,942 | INFO | __main__.&lt;module&gt;: 2023: 2025
-2026-09-29 23:16:56,957 | INFO | __main__.&lt;module&gt;: 2024: 2025
-2026-09-29 23:16:56,958 | INFO | __main__.&lt;module&gt;: 2025: 2025
+<pre>2026-09-30 09:41:42,501 | INFO | __main__.&lt;module&gt;: 2020: 2025
+2026-09-30 09:41:42,501 | INFO | __main__.&lt;module&gt;: 2021: 2025
+2026-09-30 09:41:42,501 | INFO | __main__.&lt;module&gt;: 2022: 2025
+2026-09-30 09:41:42,501 | INFO | __main__.&lt;module&gt;: 2023: 2025
+2026-09-30 09:41:42,516 | INFO | __main__.&lt;module&gt;: 2024: 2025
+2026-09-30 09:41:42,518 | INFO | __main__.&lt;module&gt;: 2025: 2025
 </pre>
 </div>
 </div>
@@ -10662,7 +10663,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:56,973 | INFO | __main__.&lt;module&gt;: Detected reference period frequency Y-JUN
+<pre>2026-09-30 09:41:42,537 | INFO | __main__.&lt;module&gt;: Detected reference period frequency Y-JUN
 </pre>
 </div>
 </div>
@@ -11075,7 +11076,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:57,083 | INFO | __main__.&lt;module&gt;: MORPC county estimates data is available for year 2026.
+<pre>2026-09-30 09:41:42,679 | INFO | __main__.&lt;module&gt;: MORPC county estimates data is available for year 2026.
 </pre>
 </div>
 </div>
@@ -11140,7 +11141,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:57,123 | INFO | __main__.&lt;module&gt;: 2026: 2026
+<pre>2026-09-30 09:41:42,715 | INFO | __main__.&lt;module&gt;: 2026: 2026
 </pre>
 </div>
 </div>
@@ -11501,7 +11502,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:57,237 | INFO | __main__.&lt;module&gt;: MORPC sub-county estimates data is available for year 2026.
+<pre>2026-09-30 09:41:42,800 | INFO | __main__.&lt;module&gt;: MORPC sub-county estimates data is available for year 2026.
 </pre>
 </div>
 </div>
@@ -11566,7 +11567,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:57,251 | INFO | __main__.&lt;module&gt;: 2026: 2026
+<pre>2026-09-30 09:41:42,832 | INFO | __main__.&lt;module&gt;: 2026: 2026
 </pre>
 </div>
 </div>
@@ -11855,7 +11856,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:57,344 | INFO | __main__.&lt;module&gt;: Including MORPC projections for years: 2025, 2030, 2035, 2040, 2045, 2050, 2055
+<pre>2026-09-30 09:41:42,902 | INFO | __main__.&lt;module&gt;: Including MORPC projections for years: 2025, 2030, 2035, 2040, 2045, 2050, 2055
 </pre>
 </div>
 </div>
@@ -11948,8 +11949,8 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:57,391 | INFO | __main__.&lt;module&gt;: Extracting user-specified scenarios
-2026-09-29 23:16:57,391 | INFO | __main__.&lt;module&gt;: Included scenarios: 25th percentile migration, 50th percentile migration, 75th percentile migration
+<pre>2026-09-30 09:41:42,937 | INFO | __main__.&lt;module&gt;: Extracting user-specified scenarios
+2026-09-30 09:41:42,939 | INFO | __main__.&lt;module&gt;: Included scenarios: 25th percentile migration, 50th percentile migration, 75th percentile migration
 </pre>
 </div>
 </div>
@@ -12029,7 +12030,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:57,424 | INFO | __main__.&lt;module&gt;: MORPC projections data is available for all years in specified range.
+<pre>2026-09-30 09:41:42,954 | INFO | __main__.&lt;module&gt;: MORPC projections data is available for all years in specified range.
 </pre>
 </div>
 </div>
@@ -12068,7 +12069,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:57,444 | INFO | __main__.&lt;module&gt;: Available vintages:
+<pre>2026-09-30 09:41:42,970 | INFO | __main__.&lt;module&gt;: Available vintages:
 </pre>
 </div>
 </div>
@@ -12196,14 +12197,14 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:57,497 | INFO | __main__.&lt;module&gt;: Extracted vintage:
-2026-09-29 23:16:57,497 | INFO | __main__.&lt;module&gt;: 2025: 2026
-2026-09-29 23:16:57,497 | INFO | __main__.&lt;module&gt;: 2030: 2026
-2026-09-29 23:16:57,497 | INFO | __main__.&lt;module&gt;: 2035: 2026
-2026-09-29 23:16:57,508 | INFO | __main__.&lt;module&gt;: 2040: 2026
-2026-09-29 23:16:57,508 | INFO | __main__.&lt;module&gt;: 2045: 2026
-2026-09-29 23:16:57,508 | INFO | __main__.&lt;module&gt;: 2050: 2026
-2026-09-29 23:16:57,513 | INFO | __main__.&lt;module&gt;: 2055: 2026
+<pre>2026-09-30 09:41:43,005 | INFO | __main__.&lt;module&gt;: Extracted vintage:
+2026-09-30 09:41:43,015 | INFO | __main__.&lt;module&gt;: 2025: 2026
+2026-09-30 09:41:43,017 | INFO | __main__.&lt;module&gt;: 2030: 2026
+2026-09-30 09:41:43,019 | INFO | __main__.&lt;module&gt;: 2035: 2026
+2026-09-30 09:41:43,021 | INFO | __main__.&lt;module&gt;: 2040: 2026
+2026-09-30 09:41:43,023 | INFO | __main__.&lt;module&gt;: 2045: 2026
+2026-09-30 09:41:43,026 | INFO | __main__.&lt;module&gt;: 2050: 2026
+2026-09-30 09:41:43,028 | INFO | __main__.&lt;module&gt;: 2055: 2026
 </pre>
 </div>
 </div>
@@ -12256,7 +12257,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:57,517 | INFO | __main__.&lt;module&gt;: Detected reference period frequency Y-JUN
+<pre>2026-09-30 09:41:43,036 | INFO | __main__.&lt;module&gt;: Detected reference period frequency Y-JUN
 </pre>
 </div>
 </div>
@@ -12650,8 +12651,8 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:57,610 | INFO | __main__.&lt;module&gt;: Keeping all available scenarios
-2026-09-29 23:16:57,610 | INFO | __main__.&lt;module&gt;: Included scenarios: 25th percentile migration, 50th percentile migration, 75th percentile migration
+<pre>2026-09-30 09:41:43,187 | INFO | __main__.&lt;module&gt;: Keeping all available scenarios
+2026-09-30 09:41:43,189 | INFO | __main__.&lt;module&gt;: Included scenarios: 25th percentile migration, 50th percentile migration, 75th percentile migration
 </pre>
 </div>
 </div>
@@ -12731,11 +12732,11 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:57,654 | ERROR | __main__.&lt;module&gt;: Set of MORPC forecast years for which data is available does not match set derived from specified range.
-2026-09-29 23:16:57,655 | INFO | __main__.&lt;module&gt;: Specified range: [2025, 2055]
-2026-09-29 23:16:57,656 | INFO | __main__.&lt;module&gt;: Specified set: [2025, 2030, 2035, 2040, 2045, 2050, 2055]
-2026-09-29 23:16:57,659 | INFO | __main__.&lt;module&gt;: Available set: [2021, 2025, 2030, 2035, 2040, 2045, 2050]
-2026-09-29 23:16:57,660 | INFO | __main__.&lt;module&gt;: Ignoring discrepancy because ALLOW_PROJECTIONS_SUBSET is True
+<pre>2026-09-30 09:41:43,216 | ERROR | __main__.&lt;module&gt;: Set of MORPC forecast years for which data is available does not match set derived from specified range.
+2026-09-30 09:41:43,218 | INFO | __main__.&lt;module&gt;: Specified range: [2025, 2055]
+2026-09-30 09:41:43,219 | INFO | __main__.&lt;module&gt;: Specified set: [2025, 2030, 2035, 2040, 2045, 2050, 2055]
+2026-09-30 09:41:43,220 | INFO | __main__.&lt;module&gt;: Available set: [2021, 2025, 2030, 2035, 2040, 2045, 2050]
+2026-09-30 09:41:43,221 | INFO | __main__.&lt;module&gt;: Ignoring discrepancy because ALLOW_PROJECTIONS_SUBSET is True
 </pre>
 </div>
 </div>
@@ -12774,7 +12775,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:57,671 | INFO | __main__.&lt;module&gt;: Available vintages:
+<pre>2026-09-30 09:41:43,231 | INFO | __main__.&lt;module&gt;: Available vintages:
 </pre>
 </div>
 </div>
@@ -12902,13 +12903,13 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:57,705 | INFO | __main__.&lt;module&gt;: Extracted vintages:
-2026-09-29 23:16:57,705 | INFO | __main__.&lt;module&gt;: 2025: 2024
-2026-09-29 23:16:57,715 | INFO | __main__.&lt;module&gt;: 2030: 2024
-2026-09-29 23:16:57,715 | INFO | __main__.&lt;module&gt;: 2035: 2024
-2026-09-29 23:16:57,715 | INFO | __main__.&lt;module&gt;: 2040: 2024
-2026-09-29 23:16:57,715 | INFO | __main__.&lt;module&gt;: 2045: 2024
-2026-09-29 23:16:57,715 | INFO | __main__.&lt;module&gt;: 2050: 2024
+<pre>2026-09-30 09:41:43,271 | INFO | __main__.&lt;module&gt;: Extracted vintages:
+2026-09-30 09:41:43,276 | INFO | __main__.&lt;module&gt;: 2025: 2024
+2026-09-30 09:41:43,280 | INFO | __main__.&lt;module&gt;: 2030: 2024
+2026-09-30 09:41:43,283 | INFO | __main__.&lt;module&gt;: 2035: 2024
+2026-09-30 09:41:43,287 | INFO | __main__.&lt;module&gt;: 2040: 2024
+2026-09-30 09:41:43,289 | INFO | __main__.&lt;module&gt;: 2045: 2024
+2026-09-30 09:41:43,289 | INFO | __main__.&lt;module&gt;: 2050: 2024
 </pre>
 </div>
 </div>
@@ -12961,7 +12962,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:57,731 | INFO | __main__.&lt;module&gt;: Detected reference period frequency Y-JUN
+<pre>2026-09-30 09:41:43,309 | INFO | __main__.&lt;module&gt;: Detected reference period frequency Y-JUN
 </pre>
 </div>
 </div>
@@ -13749,7 +13750,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:58,035 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
+<pre>2026-09-30 09:41:43,643 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
 </pre>
 </div>
 </div>
@@ -13984,7 +13985,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:58,133 | INFO | __main__.&lt;module&gt;: Projections will not be included for 198 communities whose historical population is below the threshold (2000).
+<pre>2026-09-30 09:41:43,750 | INFO | __main__.&lt;module&gt;: Projections will not be included for 198 communities whose historical population is below the threshold (2000).
 </pre>
 </div>
 </div>
@@ -14204,7 +14205,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:58,181 | INFO | __main__.&lt;module&gt;: No data will be included for 2 communities whose historical population is below the threshold (100)
+<pre>2026-09-30 09:41:43,798 | INFO | __main__.&lt;module&gt;: No data will be included for 2 communities whose historical population is below the threshold (100)
 </pre>
 </div>
 </div>
@@ -14360,7 +14361,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:58,228 | WARNING | __main__.&lt;module&gt;: Data exists for 121 geographies for which no commentary is available. This is common because commentary is only produced for MORPC member communities, but make sure commentary is available for all member communities.
+<pre>2026-09-30 09:41:43,871 | WARNING | __main__.&lt;module&gt;: Data exists for 121 geographies for which no commentary is available. This is common because commentary is only produced for MORPC member communities, but make sure commentary is available for all member communities.
 </pre>
 </div>
 </div>
@@ -14430,13 +14431,13 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:58,261 | INFO | morpc.frictionless.frictionless.create_resource: Format not specified. Using format derived from data file extension: csv
-2026-09-29 23:16:58,261 | INFO | morpc.frictionless.frictionless.create_resource: morpc.frictionless.create_resource | INFO | Schema path not specified. Using path derived from data file path: morpc-insights-pop-temporal.schema.yaml
-2026-09-29 23:16:58,261 | INFO | morpc.frictionless.frictionless.create_resource: Sources not specified. No source information will be included in the resource.
-2026-09-29 23:16:58,261 | INFO | morpc.frictionless.frictionless.create_resource: Writing Frictionless Resource file to output_data\morpc-insights-pop-temporal.resource.yaml
-2026-09-29 23:16:58,276 | INFO | morpc.frictionless.frictionless.create_resource: Validating resource on disk.
-2026-09-29 23:16:58,276 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
-2026-09-29 23:16:58,429 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
+<pre>2026-09-30 09:41:43,925 | INFO | morpc.frictionless.frictionless.create_resource: Format not specified. Using format derived from data file extension: csv
+2026-09-30 09:41:43,926 | INFO | morpc.frictionless.frictionless.create_resource: morpc.frictionless.create_resource | INFO | Schema path not specified. Using path derived from data file path: morpc-insights-pop-temporal.schema.yaml
+2026-09-30 09:41:43,928 | INFO | morpc.frictionless.frictionless.create_resource: Sources not specified. No source information will be included in the resource.
+2026-09-30 09:41:43,938 | INFO | morpc.frictionless.frictionless.create_resource: Writing Frictionless Resource file to output_data\morpc-insights-pop-temporal.resource.yaml
+2026-09-30 09:41:43,957 | INFO | morpc.frictionless.frictionless.create_resource: Validating resource on disk.
+2026-09-30 09:41:43,958 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
+2026-09-30 09:41:44,125 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
 </pre>
 </div>
 </div>
@@ -14706,7 +14707,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:16:58,572 | INFO | __main__.&lt;module&gt;: Data Package contains all required elements
+<pre>2026-09-30 09:41:44,312 | INFO | __main__.&lt;module&gt;: Data Package contains all required elements
 </pre>
 </div>
 </div>
@@ -14750,7 +14751,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:17:01,557 | INFO | __main__.&lt;module&gt;: Data Package passed Frictionless validation.
+<pre>2026-09-30 09:41:47,287 | INFO | __main__.&lt;module&gt;: Data Package passed Frictionless validation.
 </pre>
 </div>
 </div>
@@ -14877,6 +14878,7 @@ Name: count, dtype: int64</pre>
     <span class="n">platformIncludeList</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">geoid</span><span class="p">)</span>
     <span class="c1"># Generate a title string</span>
     <span class="n">geoName</span> <span class="o">=</span> <span class="n">thisGeo</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="s2">"Name"</span><span class="p">]</span>
+    <span class="n">geoNameCompact</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="s2">"[ ()-]"</span><span class="p">,</span> <span class="s2">""</span><span class="p">,</span> <span class="n">geoName</span><span class="p">)</span>
     <span class="n">geoType</span> <span class="o">=</span> <span class="n">thisGeo</span><span class="o">.</span><span class="n">iloc</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="s2">"Geography type"</span><span class="p">]</span>
     <span class="n">geoLabel</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"Population - </span><span class="si">{</span><span class="n">geoName</span><span class="si">}</span><span class="s2">"</span>
 
@@ -15036,7 +15038,7 @@ Name: count, dtype: int64</pre>
     <span class="n">plt</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
     
     <span class="c1"># Save the figure to disk as an SVG file</span>
-    <span class="n">ax</span><span class="o">.</span><span class="n">figure</span><span class="o">.</span><span class="n">savefig</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">figuresDir</span><span class="p">,</span> <span class="s2">"</span><span class="si">{}</span><span class="s2">.svg"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">geoid</span><span class="p">)))</span>
+    <span class="n">ax</span><span class="o">.</span><span class="n">figure</span><span class="o">.</span><span class="n">savefig</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">figuresDir</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">geoid</span><span class="si">}</span><span class="s2">-</span><span class="si">{</span><span class="n">geoNameCompact</span><span class="si">}</span><span class="s2">.svg"</span><span class="p">))</span>
     
     <span class="n">plt</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="n">ax</span><span class="o">.</span><span class="n">figure</span><span class="p">)</span>
 
@@ -15099,7 +15101,7 @@ Name: count, dtype: int64</pre>
         <span class="k">if</span><span class="p">(</span><span class="n">var</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"Census count"</span><span class="p">,</span><span class="n">morpcEstimateLabel</span><span class="p">]):</span>
             <span class="n">seriesOptions</span><span class="p">[</span><span class="n">var</span><span class="p">][</span><span class="s2">"line"</span><span class="p">][</span><span class="s2">"none"</span><span class="p">]</span> <span class="o">=</span> <span class="kc">True</span>
     
-    <span class="n">writer</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">ExcelWriter</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">figuresDir</span><span class="p">,</span> <span class="s2">"</span><span class="si">{}</span><span class="s2">.xlsx"</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">geoid</span><span class="p">)),</span> <span class="n">engine</span><span class="o">=</span><span class="s1">'xlsxwriter'</span><span class="p">,</span> <span class="n">datetime_format</span><span class="o">=</span><span class="n">dateFormat</span><span class="p">)</span>
+    <span class="n">writer</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">ExcelWriter</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">figuresDir</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">geoid</span><span class="si">}</span><span class="s2">-</span><span class="si">{</span><span class="n">geoNameCompact</span><span class="si">}</span><span class="s2">.xlsx"</span><span class="p">),</span> <span class="n">engine</span><span class="o">=</span><span class="s1">'xlsxwriter'</span><span class="p">,</span> <span class="n">datetime_format</span><span class="o">=</span><span class="n">dateFormat</span><span class="p">)</span>
     <span class="c1"># Because the Date field is the index, the format here is overridden by pd.ExcelWriter's datetime_format</span>
     <span class="c1"># argument. It is included here to keep morpc.data_chart_to_excel from complaining</span>
     <span class="n">numberFormats</span><span class="p">[</span><span class="s2">"Date"</span><span class="p">]</span> <span class="o">=</span> <span class="n">dateFormat</span>
@@ -15357,7 +15359,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:18:29,993 | INFO | __main__.&lt;module&gt;: Presentation Package contains all required elements
+<pre>2026-09-30 09:44:19,928 | INFO | __main__.&lt;module&gt;: Presentation Package contains all required elements
 </pre>
 </div>
 </div>
@@ -15401,7 +15403,7 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:18:30,066 | INFO | __main__.&lt;module&gt;: Presentation Package passed Frictionless validation.
+<pre>2026-09-30 09:44:20,029 | INFO | __main__.&lt;module&gt;: Presentation Package passed Frictionless validation.
 </pre>
 </div>
 </div>
@@ -15450,54 +15452,54 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:18:30,073 | INFO | morpc.insights.insights.assemble_tileset_package: Data Package path was not specified. Using default path data.package.yaml
-2026-09-29 23:18:30,074 | INFO | morpc.insights.insights.assemble_tileset_package: Presentation Package path was not specified. Using default path presentation.package.yaml
-2026-09-29 23:18:30,075 | INFO | morpc.insights.insights.assemble_tileset_package: Tileset version was not specified. Using version derived from today's date 2026.09.29
-2026-09-29 23:18:30,075 | INFO | morpc.insights.insights.assemble_tileset_package: Thumbnail base URL was not specified. Using URL constructed from the tileset slug and the figures directory name: https://raw.githubusercontent.com/morpc-insights/insights-pop/refs/heads/main/figures/
-2026-09-29 23:18:33,559 | INFO | morpc.insights.insights.assemble_tileset_package: Reading Data Package at data.package.yaml
-2026-09-29 23:18:33,607 | INFO | morpc.insights.insights.assemble_tileset_package: Reading Presentation Package at presentation.package.yaml
-2026-09-29 23:18:33,607 | INFO | morpc.insights.insights.assemble_tileset_package: Creating tileset directory structure (as needed)
-2026-09-29 23:18:33,609 | INFO | morpc.insights.insights.assemble_tileset_package: Defining tileset package properties
-2026-09-29 23:18:33,610 | INFO | morpc.insights.insights.assemble_tileset_package: Adding README.md resource to tileset package.
-2026-09-29 23:18:33,611 | INFO | morpc.insights.insights.assemble_tileset_package: Adding Maintainer Guide resource to tileset package.
-2026-09-29 23:18:33,611 | INFO | morpc.insights.insights.assemble_tileset_package: Adding resources defined in data package.
-2026-09-29 23:18:33,612 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Resource: output
-2026-09-29 23:18:33,615 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Resource: input_combinedpop
-2026-09-29 23:18:33,618 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Resource: input_geoslookup
-2026-09-29 23:18:33,623 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Resource: process
-2026-09-29 23:18:33,623 | INFO | morpc.insights.insights.assemble_tileset_package: Copying files associated with Data Package resource 'output'
-2026-09-29 23:18:33,623 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\output_data\morpc-insights-pop-temporal.csv). Will not copy file.
-2026-09-29 23:18:33,623 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Detected schema associated with resource output. Copying schema from data package to tileset package
-2026-09-29 23:18:33,623 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\output_data\morpc-insights-pop-temporal.schema.yaml). Will not copy file.
-2026-09-29 23:18:33,633 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Detected standalone resource file. Copying resource file from data package to tileset package
-2026-09-29 23:18:33,633 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\output_data\morpc-insights-pop-temporal.resource.yaml). Will not copy file.
-2026-09-29 23:18:33,633 | INFO | morpc.insights.insights.assemble_tileset_package: Copying files associated with Data Package resource 'input_combinedpop'
-2026-09-29 23:18:33,638 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\input_data\morpc-pop-collect.csv). Will not copy file.
-2026-09-29 23:18:33,642 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Detected schema associated with resource input_combinedpop. Copying schema from data package to tileset package
-2026-09-29 23:18:33,642 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\input_data\morpc-pop-collect.schema.yaml). Will not copy file.
-2026-09-29 23:18:33,642 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Detected standalone resource file. Copying resource file from data package to tileset package
-2026-09-29 23:18:33,642 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\input_data\morpc-pop-collect.resource.yaml). Will not copy file.
-2026-09-29 23:18:33,642 | INFO | morpc.insights.insights.assemble_tileset_package: Copying files associated with Data Package resource 'input_geoslookup'
-2026-09-29 23:18:33,654 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\https:\github.com\morpc\morpc-geos-collect\releases\download\v2026.9.11\morpc-geos-lookup.csv). Will not copy file.
-2026-09-29 23:18:33,661 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Detected schema associated with resource input_geoslookup. Copying schema from data package to tileset package
-2026-09-29 23:18:33,662 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\input_data\morpc-geos-lookup.schema.yaml). Will not copy file.
-2026-09-29 23:18:33,664 | INFO | morpc.insights.insights.assemble_tileset_package: Copying files associated with Data Package resource 'process'
-2026-09-29 23:18:33,664 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\morpc-insights-pop-temporal.ipynb). Will not copy file.
-2026-09-29 23:18:33,664 | INFO | morpc.insights.insights.assemble_tileset_package: Adding resources defined in presentation package.
-2026-09-29 23:18:33,671 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Resource: commentary
-2026-09-29 23:18:33,674 | INFO | morpc.insights.insights.assemble_tileset_package: Copying files associated with Presentation Package resource 'commentary'
-2026-09-29 23:18:33,675 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\input_data\insights-pop-commentary.xlsx). Will not copy file.
-2026-09-29 23:18:33,676 | INFO | morpc.insights.insights.assemble_tileset_package: Loading commentary provided with presentation package
-2026-09-29 23:18:33,701 | INFO | morpc.insights.insights.assemble_tileset_package: No missing values detected.
-2026-09-29 23:18:33,703 | INFO | morpc.insights.insights.assemble_tileset_package: Creating copies of the thumbnails in the tileset package.
-2026-09-29 23:18:33,704 | INFO | morpc.insights.insights.assemble_tileset_package: Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\figures\1600000US3902680.svg). Will not copy file. Notifications will be suppressed for remaining files.
-2026-09-29 23:18:33,710 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
-2026-09-29 23:18:33,723 | INFO | morpc.insights.insights.assemble_tileset_package: Writing updated catalog to disk
-2026-09-29 23:18:33,792 | INFO | morpc.insights.insights.assemble_tileset_package: Checking completeness of Tileset Package object
-2026-09-29 23:18:33,793 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Tileset package object is complete
-2026-09-29 23:18:33,793 | INFO | morpc.insights.insights.assemble_tileset_package: Creating README.md file
-2026-09-29 23:18:33,794 | INFO | morpc.insights.insights.assemble_tileset_package: Writing tileset package descriptor to disk
-2026-09-29 23:18:36,802 | INFO | morpc.insights.insights.assemble_tileset_package: Tileset Package is a valid Frictionless Package.
+<pre>2026-09-30 09:44:20,038 | INFO | morpc.insights.insights.assemble_tileset_package: Data Package path was not specified. Using default path data.package.yaml
+2026-09-30 09:44:20,039 | INFO | morpc.insights.insights.assemble_tileset_package: Presentation Package path was not specified. Using default path presentation.package.yaml
+2026-09-30 09:44:20,040 | INFO | morpc.insights.insights.assemble_tileset_package: Tileset version was not specified. Using version derived from today's date 2026.09.30
+2026-09-30 09:44:20,041 | INFO | morpc.insights.insights.assemble_tileset_package: Thumbnail base URL was not specified. Using URL constructed from the tileset slug and the figures directory name: https://raw.githubusercontent.com/morpc-insights/insights-pop/refs/heads/main/figures/
+2026-09-30 09:44:23,731 | INFO | morpc.insights.insights.assemble_tileset_package: Reading Data Package at data.package.yaml
+2026-09-30 09:44:23,792 | INFO | morpc.insights.insights.assemble_tileset_package: Reading Presentation Package at presentation.package.yaml
+2026-09-30 09:44:23,793 | INFO | morpc.insights.insights.assemble_tileset_package: Creating tileset directory structure (as needed)
+2026-09-30 09:44:23,795 | INFO | morpc.insights.insights.assemble_tileset_package: Defining tileset package properties
+2026-09-30 09:44:23,796 | INFO | morpc.insights.insights.assemble_tileset_package: Adding README.md resource to tileset package.
+2026-09-30 09:44:23,798 | INFO | morpc.insights.insights.assemble_tileset_package: Adding Maintainer Guide resource to tileset package.
+2026-09-30 09:44:23,799 | INFO | morpc.insights.insights.assemble_tileset_package: Adding resources defined in data package.
+2026-09-30 09:44:23,800 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Resource: output
+2026-09-30 09:44:23,803 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Resource: input_combinedpop
+2026-09-30 09:44:23,807 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Resource: input_geoslookup
+2026-09-30 09:44:23,814 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Resource: process
+2026-09-30 09:44:23,818 | INFO | morpc.insights.insights.assemble_tileset_package: Copying files associated with Data Package resource 'output'
+2026-09-30 09:44:23,820 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\output_data\morpc-insights-pop-temporal.csv). Will not copy file.
+2026-09-30 09:44:23,825 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Detected schema associated with resource output. Copying schema from data package to tileset package
+2026-09-30 09:44:23,830 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\output_data\morpc-insights-pop-temporal.schema.yaml). Will not copy file.
+2026-09-30 09:44:23,834 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Detected standalone resource file. Copying resource file from data package to tileset package
+2026-09-30 09:44:23,834 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\output_data\morpc-insights-pop-temporal.resource.yaml). Will not copy file.
+2026-09-30 09:44:23,837 | INFO | morpc.insights.insights.assemble_tileset_package: Copying files associated with Data Package resource 'input_combinedpop'
+2026-09-30 09:44:23,838 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\input_data\morpc-pop-collect.csv). Will not copy file.
+2026-09-30 09:44:23,843 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Detected schema associated with resource input_combinedpop. Copying schema from data package to tileset package
+2026-09-30 09:44:23,845 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\input_data\morpc-pop-collect.schema.yaml). Will not copy file.
+2026-09-30 09:44:23,848 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Detected standalone resource file. Copying resource file from data package to tileset package
+2026-09-30 09:44:23,850 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\input_data\morpc-pop-collect.resource.yaml). Will not copy file.
+2026-09-30 09:44:23,850 | INFO | morpc.insights.insights.assemble_tileset_package: Copying files associated with Data Package resource 'input_geoslookup'
+2026-09-30 09:44:23,850 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\https:\github.com\morpc\morpc-geos-collect\releases\download\v2026.9.11\morpc-geos-lookup.csv). Will not copy file.
+2026-09-30 09:44:23,850 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Detected schema associated with resource input_geoslookup. Copying schema from data package to tileset package
+2026-09-30 09:44:23,850 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\input_data\morpc-geos-lookup.schema.yaml). Will not copy file.
+2026-09-30 09:44:23,861 | INFO | morpc.insights.insights.assemble_tileset_package: Copying files associated with Data Package resource 'process'
+2026-09-30 09:44:23,862 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\morpc-insights-pop-temporal.ipynb). Will not copy file.
+2026-09-30 09:44:23,863 | INFO | morpc.insights.insights.assemble_tileset_package: Adding resources defined in presentation package.
+2026-09-30 09:44:23,864 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Resource: commentary
+2026-09-30 09:44:23,866 | INFO | morpc.insights.insights.assemble_tileset_package: Copying files associated with Presentation Package resource 'commentary'
+2026-09-30 09:44:23,867 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\input_data\insights-pop-commentary.xlsx). Will not copy file.
+2026-09-30 09:44:23,868 | INFO | morpc.insights.insights.assemble_tileset_package: Loading commentary provided with presentation package
+2026-09-30 09:44:23,890 | INFO | morpc.insights.insights.assemble_tileset_package: No missing values detected.
+2026-09-30 09:44:23,890 | INFO | morpc.insights.insights.assemble_tileset_package: Creating copies of the thumbnails in the tileset package.
+2026-09-30 09:44:23,896 | INFO | morpc.insights.insights.assemble_tileset_package: Destination path and source path resolve to the same absolute path (C:\Users\aporr\github\insights-pop\figures\M100000US3902680-Ashville.svg). Will not copy file. Notifications will be suppressed for remaining files.
+2026-09-30 09:44:23,909 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
+2026-09-30 09:44:23,915 | INFO | morpc.insights.insights.assemble_tileset_package: Writing updated catalog to disk
+2026-09-30 09:44:24,000 | INFO | morpc.insights.insights.assemble_tileset_package: Checking completeness of Tileset Package object
+2026-09-30 09:44:24,001 | INFO | morpc.insights.insights.assemble_tileset_package: --&gt; Tileset package object is complete
+2026-09-30 09:44:24,002 | INFO | morpc.insights.insights.assemble_tileset_package: Creating README.md file
+2026-09-30 09:44:24,006 | INFO | morpc.insights.insights.assemble_tileset_package: Writing tileset package descriptor to disk
+2026-09-30 09:44:27,098 | INFO | morpc.insights.insights.assemble_tileset_package: Tileset Package is a valid Frictionless Package.
 </pre>
 </div>
 </div>
@@ -15539,7 +15541,8 @@ Name: count, dtype: int64</pre>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-09-29 23:18:36,812 | INFO | __main__.&lt;module&gt;: Exporting notebook to HTML format
+<pre>2026-09-30 09:44:27,110 | INFO | __main__.&lt;module&gt;: Exporting notebook to HTML format
+morpc.notebook_to_html | INFO | Notebook path was not specified. Using path of calling notebook.
 </pre>
 </div>
 </div>

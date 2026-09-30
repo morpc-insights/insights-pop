@@ -6,7 +6,7 @@ contributors:
   - title: MORPC Data Team
     organization: Mid-Ohio Regional Planning Commission
     email: dataandmaps@morpc.org
-version: 2026.09.29
+version: 2026.09.30
 resources:
   - name: commentary
     type: table
@@ -18,8 +18,8 @@ resources:
     scheme: file
     format: xlsx
     mediatype: application/vnd.ms-excel
-    hash: f7740ef2d1620fd91e80f71485dc85b5
-    bytes: 20175
+    hash: a5b937a40535dabb2efc50285d9ce201
+    bytes: 21163
     schema: input_data/insights-pop-commentary.schema.yaml
 _visualizationSpec: useProvided
 _visualizationSpecOverride: null
