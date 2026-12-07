@@ -2,7 +2,7 @@
 
 ## Version
 
-Current version: 2026.09.30
+Current version: 2026.12.07
 
 ## Contributors
 

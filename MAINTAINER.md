@@ -38,28 +38,22 @@ This tileset includes data from the following sources.  The expected update cycl
 
 ### Step 2: Update presentation package
 
-#### Update the headlines and commentary providing insights about the data
-
 Note: These instructions assume that you are the subject matter expert for this data and that you are prepared to produce insightful headlines and commentary based on the data. If there is another person who would be more appropriate for the task, ask them to complete these steps instead.
 
-  - The previous step produced a file "catalog.xlsx" which includes a record for the region and each county and community for which an Insights tile should be produced.
-  - Open the "catalog.xlsx" file in your spreadsheet software.
+  - Open the commentary spreadsheet, "./input-data/insights-pop-commentary.xlsx", in your spreadsheet software.
   - For each geography (record) in the table, study the corresponding chart that was produced by the notebook in the previous step (you can look at either the SVG chart or the Excel chart) and note any interesting patterns, trends, etc. Add a succint headline for the record in the "Headline" column that expresses the key takeaway for that geography. Then write some brief commentary in the "Commentary" column that elaborates on the takeaway.
   - Save your changes and close your spreadsheet software.
+  - Run the insights-pop-temporal.ipynb notebook again. This will incorporate the updated commentary into the catalog ("./catalog.xlsx") and update the tileset package metadata.
 
-#### Update the presentation package metadata
+### Step 3: Review metadata
 
-  - Open "presentation.package.yaml" in your text editor.
-  - Review the contents of the file.  Make any necessary revisions. Revisions are rarely required.
-  - Save your changes (if necessary) and close your text editor
+The prior step automatically produced several files containing tileset metadata.  Review the files and make sure everything looks good. All of these files are constructed by the insights-pop-temporal.ipynb notebook. If revisions are required, make the necessary changes to the code in the notebook.
 
-### Step 3: Update tileset package
-
-Use `morpc.insights.assemble_tileset()` (included in [morpc-py](https://github.com/morpc/morpc-py)) to produce the following files:
-    - tileset.package.yaml - The machine-readable specification for the tileset 
-    - README.md	- The human-readable summary of the Tileset
-
-Review both files.  Both files should be produced entirely from existing metadata. No revisions should be required.  If revisions are required, make changes to upstream metadata (typically presentation.package.yaml or data.package.yaml).
+  - data.package.yaml - The machine-readable specification for the Insights Data Package
+  - presentation.package.yaml - The machine-readable specification for the Insights Presentation Package
+  - tileset.package.yaml - The machine-readable specification for the Insights Tileset Package
+  - README.md	- The human-readable summary of the tileset
+  - catalog.xlsx - This is an exerpt of the Insights master catalog. It will be merged into the master catalog as part of the Insights platform update process (see below)
 
 ### Step 4: Push changes to github
 
@@ -68,3 +62,8 @@ Commit your changes in Git and push the branch to GitHub.  Initiate a pull reque
 ### Step 5: Initiate Insights platform update
 
 Notify MORPC Data & Mapping leadership via email to [dataandmaps@morpc.org](mailto:dataandmaps@morpc.org) that updates are ready for review and publishing. Provide a link to the pull request in GitHub.
+
+Data & Mapping leadership will review the final content.  If everything looks good, they will coordinate the updates for the Insights platform.  The following two things need to happen at approximately the same time:
+
+  1. Your branch will be merged into the main branch in GitHub. This will make the new figures accessible to the Insights platform.
+  2. The Insights master catalog will be updated in ArcGIS Online.  This will cause the platform to display the new headlines, commentary, and figures.

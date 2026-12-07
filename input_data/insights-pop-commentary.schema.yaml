@@ -23,7 +23,6 @@ fields:
   - name: ThumbnailURL
     type: string
     description: Link to the thumbnail image that is shown on the tile
-    format: uri
   - name: DataProductURL
     type: string
     description: Link to the data product from which the tile content was extracted
