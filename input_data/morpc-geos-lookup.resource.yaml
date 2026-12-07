@@ -1,17 +1,19 @@
 name: morpc-geos-lookup
 type: table
 title: Identifiers for geographies of interest to MORPC
-description: 'This table provides the identifiers for a set of geographies for the
-  MORPC 15-county region derived from several sources. The geographies themselves
+description: 'This table provides the identifiers and metadata for a set of geographies
+  for the MORPC 15-county region derived from several sources. The geographies themselves
   are available in an associated geopackage. For more information, see the morpc-geos-collect
-  workflow.  Identifiers are included for the following geographies: COUNTY, PLACE,
-  COUNTY-COUSUB, COUNTY-TRACT, PLACE-COUNTY, COUNTY-TOWNSHIP-REMAINDER, JURIS, JURIS-COUNTY,
-  REGION15, REGION10, REGION7, REGIONCORPO, REGIONCEDS, REGIONONECBUS'
+  workflow.  Identifiers are included for the following geographies: JURIS, URBANAREA,
+  PLACE, PLACE-COUNTY, COUNTY-MORPC, REGIONCORPO, LIBRARYD, CBSA, UNSD, COUNTY, REGIONSWACO,
+  COUNTY-TOWNSHIP-REMAINDER, REGIONONECBUS, REGION7, REGION15, REGIONCEDS, JURIS-COUNTY,
+  REGIONMPO-MORPC, REGION10, REGIONTDM-MORPC, JURIS-COUNTY-MORPC, COUNTY-COUSUB, JURIS-MORPC'
 profile: data-resource
-path: morpc-geos-lookup.csv
-scheme: file
+path: https://github.com/morpc/morpc-geos-collect/releases/download/v2026.10.9/morpc-geos-lookup.csv
+scheme: https
 format: csv
 mediatype: text/csv
-hash: 35fb7e7d886a259eeffd46c1158b0ef2
-bytes: 130804
+hash: db9e337cac2d5c0ec9d2aedde86e27b1
+bytes: 288380
 schema: morpc-geos-lookup.schema.yaml
+_cache: morpc-geos-lookup.csv

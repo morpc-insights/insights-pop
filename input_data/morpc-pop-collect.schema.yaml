@@ -1,48 +1,43 @@
 fields:
-  - name: POP
-    type: integer
-    description: 'Population'
-  - name: GEOIDFQ
+  - name: geoidfq
     type: string
     description: 'Unique identifier for the geography as issued by MORPC.  These are identical to Census-issued GEOIDs for Census geographies.'
-  - name: SUMLEVEL
+  - name: sumlevel
     type: string
     description: 'Code which designates the summary level (geography type) for which the GEOID applies.  The combination of SUMLEVEL and GEOID uniquely identify the geography for the record.  This SUMLEVEL is issued by MORPC, however they are identical to Census-issued SUMLEVELs where applicable.'
-  - name: REFERENCE_PERIOD
-    type: string
-    description: 'Period for which the estimate applies'
-  - name: REFERENCE_PERIOD_FREQ
-    type: string
-    description: 'Frequency descriptor for reference period as used by the Python Pandas package'
-  - name: VINTAGE_PERIOD
-    type: string
-    description: 'Period reflecting the vintage of the estimate'
-  - name: VINTAGE_PERIOD_FREQ
-    type: string
-    description: 'Frequency descriptor for vintage period as used by the Python Pandas package'
-  - name: VALUE_TYPE
-    type: string
-    description: 'Describes the nature of the population value.  Valid values are ESTIMATE, COUNT, or FORECAST.'
-  - name: CONF_LEVEL
-    type: number
-    description: 'Confidence level for population value (where applicable)'
-  - name: CONF_LIMIT_UPPER
-    type: integer
-    description: 'Upper confidence limit for population value (where applicable)'
-  - name: CONF_LIMIT_LOWER
-    type: integer
-    description: 'Lower confidence limit for population value (where applicable)'
-  - name: SOURCE
+  - name: source
     type: string
     description: 'Standard descriptor which indicates the source of the population value. See morpc-pop-collect workflow documentation for details.'
-  - name: LAST_UPDATED
+  - name: value_type
+    type: string
+    description: 'Describes the nature of the population value.  Valid values are ESTIMATE, COUNT, or FORECAST.'
+  - name: vintage_period
+    type: string
+    description: 'Period reflecting the vintage of the estimate'
+  - name: vintage_period_freq
+    type: string
+    description: 'Frequency descriptor for vintage period as used by the Python Pandas package'
+  - name: scenario
+    type: string
+    description: 'Title or other short descriptor for the scenario for which the estimate applies. Must be unique within each source/value type/vintage combination.'
+  - name: reference_period
+    type: string
+    description: 'Period for which the estimate applies'
+  - name: reference_period_freq
+    type: string
+    description: 'Frequency descriptor for reference period as used by the Python Pandas package'
+  - name: pop
+    type: integer
+    description: 'Population'
+  - name: last_updated
     type: date
     description: 'ISO8601-compliant date string indicating when the record was last updated.'
 missingValues:
   - ''
 primaryKey:
-  - GEOIDFQ
-  - REFERENCE_PERIOD
-  - VINTAGE_PERIOD
-  - VALUE_TYPE
-  - SOURCE  
+  - geoidfq
+  - source
+  - value_type
+  - vintage_period
+  - scenario
+  - reference_period

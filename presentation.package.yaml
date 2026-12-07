@@ -1,0 +1,26 @@
+name: insights-pop-presentation
+title: MORPC Insights | Population | Presentation Package
+description: This package includes the presentation details for the insights-pop (population)
+  tileset included in the MORPC Insights Platform.
+contributors:
+  - title: MORPC Data Team
+    organization: Mid-Ohio Regional Planning Commission
+    email: dataandmaps@morpc.org
+version: 2026.12.07
+resources:
+  - name: commentary
+    type: table
+    title: MORPC Insights | Population | Commentary
+    description: This spreadsheet includes headlines and commentary which describe
+      the data visualizations which comprise the insights-pop (population) tileset
+      included in the MORPC Insights Platform.
+    path: input_data/insights-pop-commentary.xlsx
+    scheme: file
+    format: xlsx
+    mediatype: application/vnd.ms-excel
+    hash: 6ca3269c9b7ff1d9e02a6cb914de7593
+    bytes: 24107
+    schema: input_data/insights-pop-commentary.schema.yaml
+_visualizationSpec: useProvided
+_visualizationSpecOverride: null
+_moreContextUrl: null
