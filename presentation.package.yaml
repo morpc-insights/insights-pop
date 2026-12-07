@@ -23,4 +23,4 @@ resources:
     schema: input_data/insights-pop-commentary.schema.yaml
 _visualizationSpec: useProvided
 _visualizationSpecOverride: null
-_moreContextUrl: null
+_moreContextUrl: https://morpc.github.io/morpc-county-controls/deliverables/MORPC%20Population%20Projections%20White%20Paper.pdf

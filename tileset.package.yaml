@@ -108,12 +108,12 @@ resources:
     format: xlsx
     mediatype: application/vnd.ms-excel
     encoding: utf-8
-    hash: 9dbf45b663b490624ce6db6867c3fc90
-    bytes: 16237
+    hash: a5ae8f8ff7053a2ebf3dfcc099ea1343
+    bytes: 16971
     schema: catalog.schema.yaml
 _vintage: '2026'
 _updateInterval: annually
 _techDetailsUrl: https://github.com/morpc-insights/insights-pop
 _visualizationSpec: useProvided
 _visualizationSpecOverride: null
-_moreContextUrl: null
+_moreContextUrl: https://morpc.github.io/morpc-county-controls/deliverables/MORPC%20Population%20Projections%20White%20Paper.pdf

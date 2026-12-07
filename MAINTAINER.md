@@ -59,9 +59,29 @@ The prior step automatically produced several files containing tileset metadata.
 
 Commit your changes in Git and push the branch to GitHub.  Initiate a pull request to merge the branch into main.
 
-### Step 5: Initiate Insights platform update
+### Step 5: Update ArcGIS Online dashboard
 
-Notify MORPC Data & Mapping leadership via email to [dataandmaps@morpc.org](mailto:dataandmaps@morpc.org) that updates are ready for review and publishing. Provide a link to the pull request in GitHub.
+The following steps will update the interactive dashboard that users see when they click the target data product link from the Insights tiles.
+
+  - Log in to ArcGIS Online
+  - Locate the item page for hosted table "[morpc_insights_pop_temporal](https://morpc.maps.arcgis.com/home/item.html?id=2f1ae344b24f44398f09dccb61d45347)" (item ID 2f1ae344b24f44398f09dccb61d45347).  Make sure you DO NOT accidentally chose the item page for the associated CSV file (this has a different item ID).
+  - Update the data for the hosted table.
+    - Select the "Update from a file" option
+    - Select the "Overwrite entire feature layer" option
+    - Select the file "./output_data/morpc-insights-pop-temporal.csv" in your local "insights-pop" GitHub repository working directory
+    - Verify that the update finishes successfully
+  - [View the dashboard](https://www.arcgis.com/apps/dashboards/d1291225631545438293bdfcfffaef6b) as a user would see it (ideally in an incognito window).
+  - Verify that the dashboard shows the latest data that you just added.  
+    - If the new data is visible and the charts look correct, no further action is required.
+    - If the new data is not visible or the charts do not look correct, continue with the remaining steps to edit the dashboard. This is common when there was a major update, such as when new population projections are released.
+  - Locate the item page for the dashboard "[MORPC Insights - Historical and Forecasted Population](https://morpc.maps.arcgis.com/home/item.html?id=d1291225631545438293bdfcfffaef6b)" (item ID d1291225631545438293bdfcfffaef6b)
+  - Edit the dashboard, making any changes needed to ensure that all data is visible and the charts look correct.
+  - Save the changes to the dashboard
+  - [View the dashboard](https://www.arcgis.com/apps/dashboards/d1291225631545438293bdfcfffaef6b) as a user would see it (ideally in an incognito window). Verify that everything still looks correct.
+
+### Step 6: Initiate Insights platform update
+
+As soon as possible after updating the dashboard, notify MORPC Data & Mapping leadership via email to [dataandmaps@morpc.org](mailto:dataandmaps@morpc.org) that updates are ready for review and publishing. Provide a link to the pull request in GitHub.
 
 Data & Mapping leadership will review the final content.  If everything looks good, they will coordinate the updates for the Insights platform.  The following two things need to happen at approximately the same time:
 
